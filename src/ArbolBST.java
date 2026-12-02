@@ -8,7 +8,10 @@ public class ArbolBST {
     public void insertar(int valor) {
         this.raiz = insertarRecursivo(this.raiz, valor);
     }
-
+/**
+     * Inserta un nuevo valor de forma recursiva manteniendo la propiedad del BST:
+     * menores a la izquierda, mayores a la derecha (ignora duplicados).
+     */
     private NodoBST insertarRecursivo(NodoBST actual, int valor) {
         if (actual == null) {
             return new NodoBST(valor);
