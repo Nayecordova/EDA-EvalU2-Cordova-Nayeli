@@ -6,7 +6,10 @@ public class TablaHashSimple {
         this.capacidad = capacidad;
         this.tabla = new EntradaHash[capacidad];
     }
-
+/**
+     * Inserta el par clave-valor unicamente si la cubeta calculada esta libre,
+     * evitando sobrescribir registros existentes en caso de colision.
+     */
     public int calcularIndice(String clave) {
         int suma = 0;
         if (clave != null) {
